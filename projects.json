@@ -1,0 +1,32 @@
+[
+  {
+    "id": "fitdrop",
+    "title": "Fitdrop.cc",
+    "description": "An experiment in personal style using Nano Banana pro rendered using matter.js",
+    "liveUrl": "https://fitdrop.cc",
+    "repoUrl": "https://github.com/aaiiintt/fitdrop",
+    "imagePath": "/images/blocks.png",
+    "themeColor": "#EB4034",
+    "textColor": "white"
+  },
+  {
+    "id": "gpthaiku",
+    "title": "GPT Haiku",
+    "description": "Real-time poetry generation using GPT-4 and semantic search.",
+    "liveUrl": "https://poetry-gen-x99.a.run.app",
+    "repoUrl": "https://github.com/aaiiintt/gpt-haiku",
+    "imagePath": "/images/blog.png",
+    "themeColor": "#FECACA",
+    "textColor": "black"
+  },
+  {
+    "id": "matter-demo",
+    "title": "Matter Demo",
+    "description": "Physics engine playground for testing constraints and forces.",
+    "liveUrl": "https://brm.io/matter-js/",
+    "repoUrl": "https://github.com/liabru/matter-js",
+    "imagePath": "/images/matter.png",
+    "themeColor": "#2C2C2C",
+    "textColor": "white"
+  }
+]
