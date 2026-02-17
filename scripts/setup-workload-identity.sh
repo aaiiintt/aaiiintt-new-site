@@ -99,6 +99,12 @@ gcloud projects add-iam-policy-binding "$PROJECT_ID" \
   --role="roles/serviceusage.serviceUsageConsumer" \
   --condition=None
 
+echo "🔑 Granting Service Account Token Creator permissions..."
+gcloud projects add-iam-policy-binding "$PROJECT_ID" \
+  --member="serviceAccount:$SA_NAME@$PROJECT_ID.iam.gserviceaccount.com" \
+  --role="roles/iam.serviceAccountTokenCreator" \
+  --condition=None
+
 # Bind GitHub repo to service account
 echo "🔗 Binding GitHub repository to service account..."
 gcloud iam service-accounts add-iam-policy-binding "$SA_NAME@$PROJECT_ID.iam.gserviceaccount.com" \
